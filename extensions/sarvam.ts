@@ -263,7 +263,8 @@ function definitionsFromStore(stored: readonly PersistedModel[] | undefined): Pr
 			cost: model.cost,
 			contextWindow: model.contextWindow,
 			maxTokens: model.maxTokens,
-			compat: model.compat,
+			// Always use the current compatibility flags so env toggles apply to cached catalogs.
+			compat: compat(),
 			promptCache: model.promptCache,
 			samplingParams: model.samplingParams,
 		});
