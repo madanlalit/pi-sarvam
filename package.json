@@ -1,0 +1,33 @@
+{
+  "name": "pi-sarvam-provider",
+  "version": "0.1.0",
+  "description": "Sarvam AI provider for Pi: Indian-language chat models over the OpenAI-compatible Sarvam API, with a live models.dev catalog.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "sarvam",
+    "provider",
+    "llm"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/sarvam.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  }
+}
