@@ -1,4 +1,4 @@
-# pi-sarvam-provider
+# pi-sarvam
 
 [Sarvam AI](https://www.sarvam.ai) as a model provider in [Pi](https://pi.dev): Indian-language chat models behind Sarvam's OpenAI-compatible API at `https://api.sarvam.ai/v2`.
 
@@ -8,13 +8,13 @@ The extension registers the endpoint, credentials, and model catalog, then deleg
 
 ```bash
 # from npm (once published)
-pi install npm:pi-sarvam-provider
+pi install npm:pi-sarvam
 
 # from git
-pi install git:github.com/<you>/pi-sarvam-provider
+pi install git:github.com/<you>/pi-sarvam
 
 # from a local checkout
-pi install ./pi-sarvam-provider
+pi install ./pi-sarvam
 ```
 
 Then set the key and pick a model:
@@ -24,7 +24,7 @@ export SARVAM_API_KEY=sk_...
 pi --model sarvam/glm5.3
 ```
 
-`pi list` shows installed packages, and `pi remove pi-sarvam-provider` uninstalls.
+`pi list` shows installed packages, and `pi remove pi-sarvam` uninstalls.
 
 ## Authenticate
 

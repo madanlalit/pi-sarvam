@@ -1,5 +1,5 @@
 {
-  "name": "pi-sarvam-provider",
+  "name": "pi-sarvam",
   "version": "0.1.0",
   "description": "Sarvam AI provider for Pi: Indian-language chat models over the OpenAI-compatible Sarvam API, with a live models.dev catalog.",
   "keywords": [
