@@ -29,5 +29,13 @@
   },
   "scripts": {
     "test": "node --test test/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/madanlalit/pi-sarvam.git"
+  },
+  "homepage": "https://github.com/madanlalit/pi-sarvam#readme",
+  "bugs": {
+    "url": "https://github.com/madanlalit/pi-sarvam/issues"
   }
 }
